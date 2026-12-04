@@ -8,4 +8,4 @@ In-Camera Direction turns spoken production notes and camera footage into an edi
 | Share an edit with another assistant or connect an MCP client | [[Editing agents and MCP]] |
 | Understand what has been tested and what still needs footage | [[Verification and field tests]] |
 
-The main branch contains the renderer, source inspection, 360° framing and the illustrated walk example. The packaged editing agent, MCP server and versioned first-cut workflow are available on the development branch in [pull request 3](https://github.com/Mcgee1704/in-camera-direction/pull/3).
+The main branch includes source inspection, 360° framing, the packaged editing agent, the MCP server and the versioned first-cut workflow. Start with the illustrated walk to try the renderer on included material.

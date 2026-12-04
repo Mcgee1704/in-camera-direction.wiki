@@ -1,4 +1,4 @@
-The commands below use the development branch in [pull request 3](https://github.com/Mcgee1704/in-camera-direction/pull/3). In a fresh checkout, select it with `git switch codex/first-cut-command`. Keep footage, the evidence directory and each version in separate folders.
+Run the commands below from a checkout of `main`. Keep footage, the evidence directory and each version in separate folders.
 
 ## Prepare a first cut
 
@@ -6,7 +6,7 @@ The commands below use the development branch in [pull request 3](https://github
 python3 scripts/video_script_injection.py inspect ../footage --hash --output ../evidence
 ```
 
-Read the inventory and inspect the source images and sound. Word-timed transcripts use inventory clip IDs as filenames. For each editorial choice, record the inventory-relative source filename, source start and end in seconds, and a reason. Give the plan a version and summary. The [editorial handoff](https://github.com/Mcgee1704/in-camera-direction/blob/6687445/docs/agent-handoff.md) contains complete example files.
+Read the inventory and inspect the source images and sound. Word-timed transcripts use inventory clip IDs as filenames. For each editorial choice, record the inventory-relative source filename, source start and end in seconds, and a reason. Give the plan a version and summary. The [editorial handoff](https://github.com/Mcgee1704/in-camera-direction/blob/main/docs/agent-handoff.md) contains complete example files.
 
 ```bash
 python3 scripts/video_script_injection.py first-cut ../footage --hash \
@@ -28,7 +28,7 @@ The second workspace contains a new preview, its edit decisions and export check
 
 ## Try a complete two-version edit with the included film
 
-From the repository root on the development branch, run the following in a POSIX shell. This exercise treats the included illustrated walk as a single source. The first version shows the four-second approach to the tower and the final detail. The second keeps just the detail.
+From the repository root on `main`, run the following in a POSIX shell. This exercise treats the included illustrated walk as a single source. The first version shows the four-second approach to the tower and the final detail. The second keeps just the detail.
 
 ```bash
 demo=$(mktemp -d ../wiki-edit.XXXXXX)
